@@ -116,7 +116,7 @@ cjd-prion-bioinformatics/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/arjunbabusb/cjd-prion-bioinformatics.git
+git clone https://github.com/arjunbabusb/CJD-Prion-Bioinformatics.git
 cd cjd-prion-bioinformatics
 ```
 
