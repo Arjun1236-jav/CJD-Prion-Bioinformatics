@@ -35,28 +35,28 @@ The core biological question: *which signalling pathways are activated or silenc
 ## Figures
 
 ### 1. Pathway Activity — PrPC vs PrPSc
-![Pathway comparison](figures/01_pathway_comparison.png)
+![Pathway comparison](Figures/01_pathway_comparison.png)
 
 *Side-by-side comparison of gene expression levels in normal PrPC state (left) vs disease PrPSc state (right). Colour encodes functional category.*
 
 ---
 
 ### 2. STRING PPI Network
-![PPI Network](figures/02_ppi_network.png)
+![PPI Network](Figures/02_ppi_network.png)
 
 *Protein-protein interaction network for 20 key prion pathway genes. Node size represents connectivity (degree); edge thickness represents STRING interaction confidence score. Hub proteins (PRNP, HSPA5, DDIT3) are visible as larger nodes.*
 
 ---
 
 ### 3. Differential Expression Heatmap
-![Heatmap](figures/03_expression_heatmap.png)
+![Heatmap](Figures/03_expression_heatmap.png)
 
 *Relative expression levels across both prion states. Red = high expression, blue = low expression.*
 
 ---
 
 ### 4. Log2 Fold Change (PrPSc vs PrPC)
-![Log2FC](figures/04_log2fc_plot.png)
+![Log2FC](Figures/04_log2fc_plot.png)
 
 *Genes to the right (red) are upregulated in disease; genes to the left (blue) are downregulated. CSTB, GRP78, ATF6, TMEM106B show the strongest upregulation in PrPSc.*
 
